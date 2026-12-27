@@ -1,0 +1,7 @@
+*.dll
+*.exe
+*.lib
+*.exp
+*.obj
+*.res
+saida/
